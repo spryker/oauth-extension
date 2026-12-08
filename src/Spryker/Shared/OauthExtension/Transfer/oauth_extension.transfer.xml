@@ -40,4 +40,10 @@
     <transfer name="OauthAccessTokenValidationResponse">
     </transfer>
 
+    <transfer name="OauthIdentityProviderAuthenticationRequest" strict="true">
+    </transfer>
+
+    <transfer name="OauthIdentityProviderAuthenticationResponse" strict="true">
+    </transfer>
+
 </transfers>
